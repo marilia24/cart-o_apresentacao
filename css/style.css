@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    font-family: "Montserrat", sans-serif;
+    background-color: #e0e0e0;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+  
+.conteudo{
+    width: 400px;
+    padding: 30px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.titulo{
+    font-size: 2rem;
+    color: #7f8c8d;
+    font-weight: 300;
+    margin-top: 0;
+    margin-bottom: 20px;
+    transition: color 0.3s;
+}
+
+.descricao{
+    font-size: 1.1rem;
+    color:#7f8c8d;
+    font-weight: 300;
+    margin-top: 0;
+    margin-bottom: 20px
+}
+.linha{
+    border: none;
+    height: 1px;
+    background-color: #DDDDDD;
+    margin: 0 auto 20px;
+    width: 80%;
+}
+.telefone a{
+    text-decoration: none;
+    color: #3498db;
+    margin-bottom: 10px;
+    transition: color 0.3s;
+}
+
+.e-mail a{
+     text-decoration: none;
+    color: #3498db;
+    transition: color 0.3s;
+}
+.e-mail a:hover,.telefone a:hover,.titulo:hover{
+    color: blue;
+    
+}
